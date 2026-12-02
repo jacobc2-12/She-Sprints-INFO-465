@@ -1,6 +1,9 @@
 # She-Sprints-INFO-465
 
-This repository contains one proof-of-concept procurement audit dashboard that serves as centralized bla bla bal. It also includes a final business proposal, architectural document, our final presentation/pitch, and ____. Our solution addresses a core challenge _________, while introducing modern automation and __ through business intelligence and anlytics software Tableau.
+This repository contains one proof-of-concept procurement audit dashboard that serves as centralized repository of procurement data which can be used to analyze, report, and predict purchasing trends and patterns. We believe this dashboard will lead to improvements in decision making and drive cost-management improvements within the State Government.
+
+
+This repository also includes a final business proposal, architectural document, our final presentation/pitch, and ____. Our solution addresses a core challenge _________, while introducing modern automation and __ through business intelligence and anlytics software Tableau.
 
 ---
 
